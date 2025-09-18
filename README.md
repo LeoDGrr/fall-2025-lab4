@@ -3,4 +3,4 @@
 
 In this project, we learned how to edit images (resize and crop.) We also learned how to optimize images for best performance results.
 
-[Link to page]
+[Link to page](https://leodgrr.github.io/fall-2025-lab4/)
